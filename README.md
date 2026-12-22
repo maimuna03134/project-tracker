@@ -176,7 +176,7 @@ The password of all sample accounts is **123456**.
 | Role | Email |
 |---|---|
 | Student | student@test.com |
-| Student | jahid@test.com, tanvir@test.com, sadia@test.com, rafi@test.com |
+| Student | mayesha@test.com, faria@test.com, rafa@test.com, alexi@test.com |
 | Teacher | teacher@test.com |
 
 You can also create a new Student or Teacher account from the **Register** page.
