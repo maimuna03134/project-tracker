@@ -4,7 +4,10 @@ A web application where **students** create projects, add team members, divide t
 
 The project is built with **HTML, CSS, Python (Flask) and MySQL only**. No JavaScript is used.
 
-![ProjectTrack Dashboard](screenshots/dashboard.png)
+ <h2>Dashboard</h2>
+<p align="center">
+  <img src="../../screenshorts/dashboard.png" width="100%" alt="Banner" />
+</p>
 
 ---
 
@@ -177,7 +180,10 @@ The password of all sample accounts is **123456**.
 
 You can also create a new Student or Teacher account from the **Register** page.
 
-![Login page](screenshots/login.png)
+ <h2>Login Page</h2>
+<p align="center">
+  <img src="../../screenshorts/login.png" width="100%" alt="Banner" />
+</p>
 
 ---
 
