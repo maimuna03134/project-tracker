@@ -97,7 +97,7 @@ project-tracker/
 Open a terminal (or VS Code terminal) in the folder where you want the project:
 
 ```bash
-git clone <your-repository-link>
+git clone https://github.com/maimuna03134/project-tracker.git
 cd project-tracker
 ```
 
