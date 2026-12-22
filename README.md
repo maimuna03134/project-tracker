@@ -7,7 +7,7 @@ The project is built with **HTML, CSS, Python (Flask) and MySQL only**. No JavaS
 <h1 align="center">ProjectTrack</h1>
 
 <p align="center">
-  <img src="dashboard.png" alt="ProjectTrack Dashboard" width="900">
+ <img src="screenshorts/dashboard.png" alt="ProjectTrack Dashboard" width="900">
 </p>
 
 ---
@@ -183,7 +183,7 @@ You can also create a new Student or Teacher account from the **Register** page.
 
  <h2>Login Page</h2>
 <p align="center">
-  <img src="../../screenshorts/login.png" width="100%" alt="Banner" />
+  <img src="screenshorts/login.png" width="100%" alt="Login page" />
 </p>
 
 ---
