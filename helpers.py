@@ -1,5 +1,5 @@
 # ============================================================
-# helpers.py  -  chhoto chhoto kaj (date, naam, rong)
+# helpers.py  
 # ============================================================
 import os
 from datetime import date, datetime
