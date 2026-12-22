@@ -7,7 +7,7 @@ The project is built with **HTML, CSS, Python (Flask) and MySQL only**. No JavaS
 <h1 align="center">ProjectTrack</h1>
 
 <p align="center">
-  <img src="/dashboard.png" alt="ProjectTrack Dashboard" width="900">
+  <img src="dashboard.png" alt="ProjectTrack Dashboard" width="900">
 </p>
 
 ---
