@@ -4,9 +4,10 @@ A web application where **students** create projects, add team members, divide t
 
 The project is built with **HTML, CSS, Python (Flask) and MySQL only**. No JavaScript is used.
 
- <h2>Dashboard</h2>
+<h1 align="center">ProjectTrack</h1>
+
 <p align="center">
-  <img src="../../screenshorts/dashboard.png" width="100%" alt="Banner" />
+  <img src="screenshots/dashboard.png" alt="ProjectTrack Dashboard" width="900">
 </p>
 
 ---
