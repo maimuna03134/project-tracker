@@ -6,7 +6,7 @@ The project is built with **HTML, CSS, Python (Flask) and MySQL only**. No JavaS
 
  <h2>Dashboard</h2>
 <p align="center">
-  <img src="../../screenshorts/dashboard.png" width="100%" alt="Banner" />
+  <img src="./dashboard.png" width="100%" alt="Banner" />
 </p>
 
 ---
